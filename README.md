@@ -109,11 +109,11 @@ python -m flake8 .
 
 | Name | Role |
 |---|---|
-| [Name 1] | Repository and Git lead |
-| [Name 2] | Backend developer |
-| [Name 3] | Frontend developer |
-| [Name 4] | CI/CD engineer |
-| [Name 5] | Docker and deployment engineer |
+| HARSHA NAIK| Repository and Git lead |
+| HARSHA VARDHANA H | Backend developer |
+| HARSHA HN| Frontend developer |
+| HARDIK V ADAGOORU | CI/CD engineer |
+| DJ RAMA | Docker and deployment engineer |
 
 ## Academic Note
 
