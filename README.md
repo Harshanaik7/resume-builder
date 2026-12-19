@@ -122,11 +122,11 @@ npm install && npx eslint static/js   # JavaScript check
 
 | Name | Role |
 |---|---|
-| [Name 1] | Repository and Git lead |
-| [Name 2] | Backend developer |
-| [Name 3] | Frontend developer |
-| [Name 4] | CI/CD engineer |
-| [Name 5] | Docker and deployment engineer |
+| HARSHA VARDHANA H | Repository and Git lead |
+| HARSHA HN | Backend developer |
+| GOKUL RAM DG | Frontend developer |
+| HARDIK V ADAGOORU | CI/CD engineer |
+| HARSHA M NAIK | Docker and deployment engineer |
 
 ## Academic Note
 
