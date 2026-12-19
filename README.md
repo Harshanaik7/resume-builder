@@ -4,7 +4,7 @@ A web app where you fill in a form, see your resume update live, pick a template
 
 This is a **DevOps Mini Project** (5th Semester, SNPSU). It focuses on version control, testing, containerization, CI/CD, and deployment.
 
-**Live demo:** [add your Render URL here after deployment]
+**Live demo:** [ https://resume-builder-docker-ddu3.onrender.com ]
 
 ---
 
